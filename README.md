@@ -1,5 +1,6 @@
 # Bank-Loan-Application-Analytics-in-Excel
 
+
 An Excel-based dashboard analyzing 14,385 bank loan applications to evaluate loan performance, risk segments, and portfolio health using PivotTables and interactive dashboard filters.
 
 ![](https://github.com/mynameissajil-pixel/Bank-Loan-Application-Analytics-in-Excel/blob/b88d02b7b5a9a8edc57ed03333d94653a24558e7/Screenshot%202026-06s-19%20220609.png)
@@ -63,8 +64,3 @@ This project analyzes a bank's loan application dataset to understand lending pe
 
 This analysis highlights a portfolio with a strong majority of healthy loans (84% Good), but with concentrated risk in specific states, loan purposes, and longer repayment terms. These insights can guide targeted underwriting adjustments and risk management strategies to improve overall portfolio performance.
 
-
-
-## 📬 Contact
-
-*[Your name / LinkedIn / email]*
