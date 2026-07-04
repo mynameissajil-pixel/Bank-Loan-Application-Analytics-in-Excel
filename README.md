@@ -3,7 +3,7 @@
 
 An Excel-based dashboard analyzing 14,385 bank loan applications to evaluate loan performance, risk segments, and portfolio health using PivotTables and interactive dashboard filters.
 
-![Dashboard](screenshots/dashboard.png)
+[![Dashboard](screenshots/dashboard.png)](https://github.com/mynameissajil-pixel/Bank-Loan-Application-Analytics-in-Excel/blob/b88d02b7b5a9a8edc57ed03333d94653a24558e7/Screenshot%202026-06s-19%20220609.png)
 
 ---
 
